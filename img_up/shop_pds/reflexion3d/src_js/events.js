@@ -1,0 +1,1 @@
+$(function(){const a=document.querySelectorAll(".hide-div");if($(window).width()>769){$("header").mouseenter(function(){$(".nav_all").stop().fadeIn()});$("header").mouseleave(function(){$(".nav_all").stop().fadeOut()})}else{$(".ham").click(function(){$(".nav_all").stop().fadeToggle();$(this).toggleClass("active")})}});
